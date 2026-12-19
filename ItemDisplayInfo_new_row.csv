@@ -1,0 +1,19 @@
+ID,ModelName_0,ModelName_1,ModelTexture_0,ModelTexture_1,InventoryIcon_0,InventoryIcon_1,GeosetGroup_0,GeosetGroup_1,GeosetGroup_2,Flags,SpellVisualID,GroupSoundIndex,HelmetGeosetVisID_0,HelmetGeosetVisID_1,Texture_0,Texture_1,Texture_2,Texture_3,Texture_4,Texture_5,Texture_6,Texture_7,ItemVisual,ParticleColorID
+187381,,,,,inv_6_2raid_trinket_4b,,0,0,0,0,0,18,0,0,,,,,,,,,0,0
+187382,,,,,inv_6_2raid_trinket_4c,,0,0,0,0,0,18,0,0,,,,,,,,,0,0
+187383,,,,,inv_6_2raid_trinket_4a,,0,0,0,0,0,18,0,0,,,,,,,,,0,0
+187384,,,,,inv_jewelcrafting_necklace3_blue,,0,0,0,0,0,18,0,0,,,,,,,,,0,0
+187385,,,,,inv_jewelcrafting_necklace3_red,,0,0,0,0,0,18,0,0,,,,,,,,,0,0
+187386,,,,,inv_jewelcrafting_necklace3_yellow,,0,0,0,0,0,18,0,0,,,,,,,,,0,0
+187387,,,,,inv_60crafted_ring2c,,0,0,0,0,0,18,0,0,,,,,,,,,0,0
+187388,,,,,inv_60crafted_ring2b,,0,0,0,0,0,18,0,0,,,,,,,,,0,0
+187389,,,,,inv_60crafted_ring2d,,0,0,0,0,0,18,0,0,,,,,,,,,0,0
+187390,,,,,warlock_ healthstone,,0,0,0,0,0,18,0,0,,,,,,,,,0,0
+187391,,,,,INV_Chest_Cloth_17,,1,0,0,0,0,0,0,0,Felskorn_Maid_Sleeve_AU,,,Felskorn_Maid_Bodice_TU,Felskorn_Maid_Bodice_TL,,,,0,0
+187392,,,,,INV_Pants_Cloth_14,,1,0,0,0,0,0,0,0,,,,,,Felskorn_Maid_Skirt_LU,Felskorn_Maid_Stocking_LL,,0,0
+187393,,,,,INV_Gauntlets_05,,0,0,0,0,0,0,0,0,,Felskorn_Maid_Cuff_AL,Felskorn_Maid_Glove_HA,,,,,,0,0
+187394,,,,,INV_Boots_05,,0,0,0,0,0,0,0,0,,,,,,,,Felskorn_Maid_Shoe_FO,0,0
+187395,,,,,INV_Chest_Cloth_17,,1,0,1,0,0,0,0,0,Felskorn_Victorian_Sleeve_AU,Felskorn_Victorian_Cuff_AL,,Felskorn_Victorian_Bodice_TU,Felskorn_Victorian_Waist_TL,Felskorn_Victorian_Apron_LU,Felskorn_Victorian_Skirt_LL,,0,0
+187396,,,,,INV_Boots_05,,0,0,0,0,0,0,0,0,,,,,,,,Felskorn_Victorian_Shoe_FO,0,0
+187397,LShoulder_Felskorn_Maid_Ruffle.mdx,RShoulder_Felskorn_Maid_Ruffle.mdx,Felskorn_Maid_Ruffle_White,Felskorn_Maid_Ruffle_White,INV_Shoulder_08,,0,0,0,0,0,0,0,0,,,,,,,,,0,0
+187398,Helm_Felskorn_Maid_Headdress.mdx,,Felskorn_Maid_Headdress_White,,INV_Helmet_04,,0,0,0,0,0,0,0,0,,,,,,,,,0,0
